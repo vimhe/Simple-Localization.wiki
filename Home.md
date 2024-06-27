@@ -1,40 +1,31 @@
 
-Henry edited this page on May 1 · [12 revisions](https://github.com/vimhe/BusinessDialogueSystem/wiki/Home/_history)
-Welcome to the Bussiness Dialog System wiki!
-Bussiness Dialog System - Readme - 2024
-Create C++ Project
-image
+## Welcome to the Simple Localization with CSV wiki!
+Simple Localization with CSV - Readme - 2024
 
-Install the Plugin
-Open Unreal Editor. Click Edit -> Plugins to open the plugin window. Search for Table Dialog System and put a check mark at it.
+## Test Example Map
+Open Unreal Editor. 
+![image](https://github.com/vimhe/Simple-Localization/assets/118166128/cf61fc05-1cf8-4ff5-8ad8-b0788f48f28c)
 
-Test Example Map
-Open Unreal Editor. Open folder (In Unreal Editor folder tab): All\Engine\Plugins\TableDialogSystem\Maps\NewMap Open Launcher Level
+## Modify localization data
+Add other data tables and put them in this folder
+![image](https://github.com/vimhe/Simple-Localization/assets/118166128/451e69f1-8b49-4bf2-ba16-89d660e12761)
 
-Create New Dialog
-Open Asset BP_DialogConfig.
-image
+## Change Language
+Blueprint method: 
+![image](https://github.com/vimhe/Simple-Localization/assets/118166128/5a1be6bb-6329-4803-b7a7-633e7331678a)
 
-AutoPlayTime ：
-Variable AutoPlayTime <= 0 requires clicking to enter the next paragraph, AutoPlayTime > 0 means the dialogue automatically plays.
+C++ method:
+	UGameInstance* GameInstance = UGameplayStatics::GetGameInstance(this);
+	ULocalizationSubsystem* LocalizationSubsystem = GameInstance->GetSubsystem<ULocalizationSubsystem>();
+	LocalizationSubsystem->SetLanguage("English");
 
-EventTrigger ：
-The variable EventTrigger is true and needs to be triggered by an event to enter the next section. image
+## Get Localization Data
+Blueprint method:
+![image](https://github.com/vimhe/Simple-Localization/assets/118166128/9b73c5f7-cedd-4772-9875-ecea8027f8e1)
 
-DialogContentArray
-ChatID: unique id
-ChatName: speaker name
-ChatText:speaker content
-ChatSound: play ChatText sound
-OptionMap: Key is opetion content, Value is ChatID
-Open BP_GameConfig
-image Type Writer: typewriter effect
+C++ method:
+	UGameInstance* GameInstance = UGameplayStatics::GetGameInstance(this);
+	ULocalizationSubsystem* LocalizationSubsystem = GameInstance->GetSubsystem<ULocalizationSubsystem>();
+	FString text = LocalizationSubsystem->Localize("Menu.Title");
 
-Open BP_RoleChatConfig
-image
-
-ChatIcon : Speaker image
-ChatSoundEffect: If chatsound is not configured in BP_DialogConfig, you can configure the dialogue sound effect here
-ChatMontage: Speaking Anim
-LeftPos : Speaker image show position
-Example of can be found @ Youtube: https://youtu.be/ub3o7H-ut7g
+Example of can be found @ Youtube: https://youtu.be/3rAR3AMReqE
