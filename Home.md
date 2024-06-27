@@ -28,4 +28,9 @@ C++ method:
 	ULocalizationSubsystem* LocalizationSubsystem = GameInstance->GetSubsystem<ULocalizationSubsystem>();
 	FString text = LocalizationSubsystem->Localize("Menu.Title");
 
+## How to Add Another Language
+Add a column language on CSV
+![image](https://github.com/vimhe/Simple-Localization/assets/118166128/c482918a-9be5-4c2f-968f-a5cbf5cbf2d9)
+Call Change Language methods can directly use
+
 Example of can be found @ Youtube: https://youtu.be/3rAR3AMReqE
