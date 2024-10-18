@@ -31,7 +31,7 @@ C++ method:
 ## How to Add Another Language
 Add a column language on CSV
 ![image](https://github.com/vimhe/Simple-Localization/assets/118166128/c482918a-9be5-4c2f-968f-a5cbf5cbf2d9)
-example: Japanese
+##example: Japanese
 Add Japanese text on csv
 ![image](https://github.com/user-attachments/assets/96a95ff2-4a65-4f51-a40e-438369d1dd17)
 ![image](https://github.com/user-attachments/assets/28b4aebd-c6db-44ce-9217-58cea4729a19)
