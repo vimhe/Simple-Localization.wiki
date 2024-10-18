@@ -51,8 +51,11 @@ modify function LanguageChanged:
 modify function GetNativeLanguage:
 ![image](https://github.com/user-attachments/assets/c9ccba19-a842-401e-ba5c-cb9b3e64be8d)
 
-find c++ file: ULocalizationSubsystem.cpp,find SetLanguage function,add Japanese
-`void ULocalizationSubsystem::SetLanguage(FString language)`
+find c++ file: ULocalizationSubsystem.cpp,find SetLanguage function
+
+void ULocalizationSubsystem::SetLanguage(FString language)
+
+add Japanese
 
 ![image](https://github.com/user-attachments/assets/281a752e-edd9-4827-9470-97992945a71a)
 
